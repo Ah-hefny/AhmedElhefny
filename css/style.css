@@ -11220,3 +11220,9 @@ strong.number[data-number="45500"]::after {
 }
 /* END MOBILE LIGHT MODE FIX */
 
+
+/* GLOBAL LIGHT COLOR SCHEME */
+:root {
+    color-scheme: only light;
+}
+/* END GLOBAL LIGHT COLOR SCHEME */
