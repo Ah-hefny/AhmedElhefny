@@ -11226,3 +11226,31 @@ strong.number[data-number="45500"]::after {
     color-scheme: only light;
 }
 /* END GLOBAL LIGHT COLOR SCHEME */
+
+/* MOBILE NAVBAR VISIBILITY FIX */
+@media (max-width: 991.98px) {
+
+    #ftco-navbar.scrolled .navbar-toggler,
+    #ftco-navbar.scrolled .navbar-toggler .oi,
+    #ftco-navbar .navbar-toggler,
+    #ftco-navbar .navbar-toggler .oi {
+        color: #ffffff !important;
+        border-color: transparent !important;
+    }
+
+    #ftco-navbar.scrolled .navbar-nav .nav-link,
+    #ftco-navbar .navbar-nav .nav-link {
+        color: #ffffff !important;
+    }
+
+    #ftco-navbar.scrolled .navbar-nav .nav-link.active,
+    #ftco-navbar .navbar-nav .nav-link.active {
+        color: #ffbd39 !important;
+    }
+
+    #ftco-navbar.scrolled {
+        background: #000000 !important;
+    }
+}
+/* END MOBILE NAVBAR VISIBILITY FIX */
+
